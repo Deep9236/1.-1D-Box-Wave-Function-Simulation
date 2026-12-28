@@ -10,4 +10,4 @@ This project visualizes the normalized wave functions ($\psi_n$) and probability
 - Matplotlib
 
 ## Output Graph
-![Wave Function Plot](download.png)
+![Wave Function Plot](wave_function_plot.png)
